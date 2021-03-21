@@ -3,8 +3,8 @@ Coding Standards: PHP
 Variable name:
 The variable name should in lower case. For multiple word variable, the should in "camelCase"
 Example:
-$data
-$userId
+   $data
+   $userId
 
 Constants Name:
 The constant name should also be in lower case.
