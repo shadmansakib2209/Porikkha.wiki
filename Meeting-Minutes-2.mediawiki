@@ -19,11 +19,11 @@ Decisions
 
 Actions
 
-   •Complete use case diagram.
+  •Complete use case diagram.
 
-   •Complete Use case details.
+  •Complete Use case details.
 
-   •Complete UI draft for each function.
+  •Complete UI draft for each function.
 
 
 
