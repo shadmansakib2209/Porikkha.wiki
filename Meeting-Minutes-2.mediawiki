@@ -10,7 +10,7 @@ Meeting Minutes 2
        
      • python standard format for coding will be used as Coding standard for the project.(sample format is uploaded in discord and GitHub Wiki).
 
-     • Documentation tool “phpDOX” is selected for the project.
+     • Documentation tool “phpDox” is selected for the project.
 
 
 
