@@ -1,12 +1,12 @@
 Meeting Minutes 2
 
-Date/Location : 21-March-2021,Discord
+*Date/Location : 21-March-2021,Discord
 
-Attendees :  Shadman Sakib (SS), Talukder Abdullah Al Talha (Abd), Irin Sultana (Ir)
+*Attendees :  Shadman Sakib (SS), Talukder Abdullah Al Talha (Abd), Irin Sultana (Ir)
    
       Start Time : 9.44pm                     End Time : 10.12pm
 
-Decisions 
+*Decisions 
        
      • python standard format for coding will be used as Coding standard for the project.(sample format is uploaded in discord and GitHub Wiki).
 
@@ -17,7 +17,7 @@ Decisions
 
 
 
-Actions
+*Actions
 
 •Complete use case diagram.
 
