@@ -2,6 +2,7 @@ Meeting Agenda
 Date/Location: 30-October-2019 in Discord
 Information Updates/Reminders
 =============================
+
 1. The next 6-8 weeks, we are going to work on a project.
 2.Everyone should be able to use git, github wiki’s, Trello, Discord.
 Decisions Needed
